@@ -1,5 +1,11 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    background-color: #DDD5D0;
+    text-align: center;
+}
+
+header, head {
+    background-color: #CFC0BD;
 }
 
 @media (min-width: 768px) {
